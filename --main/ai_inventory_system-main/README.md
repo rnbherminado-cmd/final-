@@ -1,0 +1,2 @@
+# ai_inventory_system
+project_basic_crud
